@@ -31,12 +31,30 @@ python src/predict.py       # fits model, simulates season, writes output/
 - **Simulation**: all 380 fixtures simulated 10,000 times; final table built from
   points then goal difference.
 
-## Why a 2-season window
+## Predicted 2026-27 table
 
-A single season is noisy (~38 matches per team) and overreacts to hot/cold streaks.
-Five-plus seasons is more stable but slower to reflect a genuine change in a team's
-quality (new manager, squad overhaul). Two seasons, time-weighted toward the most
-recent, is the middle ground used here.
+| # | Team | Pts | Title% | Top4% | Releg% |
+|---|---|---|---|---|---|
+| 1 | Arsenal | 79.9 | 55.5 | 97.1 | 0.0 |
+| 2 | Man City | 77.0 | 35.2 | 93.0 | 0.0 |
+| 3 | Liverpool | 67.2 | 5.0 | 56.9 | 0.0 |
+| 4 | Man United | 60.8 | 0.8 | 23.7 | 0.0 |
+| 5 | Chelsea | 59.8 | 0.5 | 20.1 | 0.0 |
+| 6 | Bournemouth | 59.4 | 0.5 | 18.8 | 0.0 |
+| 7 | Aston Villa | 59.3 | 0.6 | 18.8 | 0.0 |
+| 8 | Newcastle | 58.3 | 0.5 | 15.3 | 0.0 |
+| 9 | Brighton | 58.2 | 0.4 | 15.3 | 0.1 |
+| 10 | Brentford | 58.1 | 0.5 | 14.9 | 0.0 |
+| 11 | Nottingham Forest | 57.1 | 0.2 | 11.7 | 0.1 |
+| 12 | Everton | 52.6 | 0.1 | 3.8 | 0.3 |
+| 13 | Fulham | 52.4 | 0.1 | 3.9 | 0.2 |
+| 14 | Leeds | 51.9 | 0.0 | 3.4 | 0.4 |
+| 15 | Crystal Palace | 49.4 | 0.0 | 1.6 | 0.7 |
+| 16 | Tottenham | 48.8 | 0.0 | 1.5 | 1.1 |
+| 17 | Sunderland | 40.8 | 0.0 | 0.1 | 7.1 |
+| 18 | Coventry | 24.9 | 0.0 | 0.0 | 93.9 |
+| 19 | Ipswich | 23.3 | 0.0 | 0.0 | 96.4 |
+| 20 | Hull | 16.7 | 0.0 | 0.0 | 99.6 |
 
 ## Limitations
 
